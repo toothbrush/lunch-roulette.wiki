@@ -2,7 +2,7 @@
 
 Welcome to the lunch-roulette wiki!
 
-For the impatient: [opt-out of Lunch Roulette here](https://goo.gl/forms/wCxuxsGZx0kwfrMT2)!
+**For the impatient: [opt-out of Lunch Roulette here](https://goo.gl/forms/wCxuxsGZx0kwfrMT2)!**
 
 ## What is Lunch Roulette?
 
