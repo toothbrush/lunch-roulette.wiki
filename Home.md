@@ -2,6 +2,8 @@
 
 Welcome to the lunch-roulette wiki!
 
+For the impatient: [opt-out of Lunch Roulette here](https://goo.gl/forms/wCxuxsGZx0kwfrMT2)!
+
 ## What is Lunch Roulette?
 
 TL;DR: a chat bot randomly selects a few co-workers, and lets you all know you've been put in a group this week.  The idea is that you schedule lunch with these co-workers and get to know them a bit better!  
