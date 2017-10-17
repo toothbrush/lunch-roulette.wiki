@@ -20,7 +20,7 @@ The first thing i should admit is that the idea for Lunch Roulette isn't my own.
 
 ## So how does it work, exactly?
 
-For the Melbourne office, the current approach (on trial) is that everybody in the `#melbourne` Slack channel is automatically included in the hat, from which random groups of ±6 people are made.  Only 20% of the people are included in one run, so that it's not something everybody will be doing every time (i'm pretty sure people would get tired of it otherwise).
+For the Melbourne office, the current approach (on trial) is that everybody in the `#melbourne` Slack channel is automatically included in the hat (provided your timezone is set to `Australia/Canberra`!), from which random groups of ±6 people are made.  Only 20% of the people are included each time, so that it's not something everybody will be doing every time around (i'm pretty sure people would get tired of it otherwise – plus, there's the element of surprise!).
 
 If for whatever reason you really don't want to hear from the Lunch Roulette bot again (for example you work remotely so you can never make it to the events, or you really don't have time, or you just don't feel like it), [please feel free to unsubscribe](https://goo.gl/forms/wCxuxsGZx0kwfrMT2).  You'll be excluded next time around, even if you're in the `#melbourne` Slack channel.
 
