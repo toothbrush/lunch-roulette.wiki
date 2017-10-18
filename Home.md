@@ -26,7 +26,7 @@ If for whatever reason you really don't want to hear from the Lunch Roulette bot
 
 ### Note for SF office
 
-Currently `@ryan.odonnell` runs the SF incarnation of Lunch Roulette.  Probably the SF version will remain opt-in for now.  Talk to him if you have questions or concerns!
+Currently `@ryan.odonnell` runs the SF incarnation of Lunch Roulette.  The logic is similar, but based on the inhabitants of the `#sf-office` Slack channel.
 
 ## Unsubscribe!  Stop!  (and other useful links)
 
